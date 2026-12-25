@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cuidar Bem">
+  <rect width="512" height="512" rx="112" fill="#1F5F8B"/>
+  <path d="M256 400C150 330 100 280 100 210c0-48 36-82 80-82 32 0 60 18 76 46 16-28 44-46 76-46 44 0 80 34 80 82 0 70-50 120-156 190z" fill="#ffffff"/>
+  <path d="M256 214v100M206 264h100" stroke="#1F5F8B" stroke-width="30" stroke-linecap="round" fill="none"/>
+</svg>
